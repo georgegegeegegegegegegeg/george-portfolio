@@ -14,9 +14,7 @@
   --glass-border: rgba(148, 163, 184, 0.2);
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
   scroll-behavior: smooth;
@@ -74,6 +72,48 @@ body {
     inset 0 1px 0 rgba(255, 255, 255, 0.12);
 }
 
+/* Slow translucent-to-clear breathing effect for project cards */
+.project-glass-motion > .glass-card {
+  animation: project-glass-breathe 8s ease-in-out infinite;
+  will-change: background-color, border-color, box-shadow, backdrop-filter;
+}
+
+@keyframes project-glass-breathe {
+  0%, 100% {
+    background: rgba(15, 23, 42, 0.34);
+    border-color: rgba(148, 163, 184, 0.18);
+    -webkit-backdrop-filter: blur(18px) saturate(135%);
+    backdrop-filter: blur(18px) saturate(135%);
+    box-shadow:
+      0 16px 48px rgba(0, 0, 0, 0.18),
+      inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  }
+  50% {
+    background: rgba(15, 35, 58, 0.76);
+    border-color: rgba(103, 232, 249, 0.42);
+    -webkit-backdrop-filter: blur(28px) saturate(165%);
+    backdrop-filter: blur(28px) saturate(165%);
+    box-shadow:
+      0 22px 60px rgba(8, 145, 178, 0.16),
+      inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  }
+}
+
+.project-glass-motion:hover > .glass-card {
+  animation-play-state: paused;
+  background: rgba(15, 35, 58, 0.82);
+  border-color: rgba(103, 232, 249, 0.62);
+  box-shadow:
+    0 24px 68px rgba(8, 145, 178, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-glass-motion > .glass-card {
+    animation: none;
+  }
+}
+
 .glass-nav {
   background: rgba(2, 6, 23, 0.58);
   border-bottom: 1px solid rgba(148, 163, 184, 0.14);
@@ -98,9 +138,7 @@ body {
   transition: border-color 200ms ease, box-shadow 200ms ease, background 200ms ease;
 }
 
-.glass-input::placeholder {
-  color: #94a3b8;
-}
+.glass-input::placeholder { color: #94a3b8; }
 
 .glass-input:focus {
   border-color: rgba(34, 211, 238, 0.75);
