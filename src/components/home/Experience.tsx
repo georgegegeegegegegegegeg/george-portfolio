@@ -24,14 +24,11 @@ const timeline = [
 
 const Experience = () => {
   return (
-    <section id="experience" className="py-28 bg-slate-900 px-6">
+    <section id="experience" className="glass-section py-28 bg-slate-900 px-6">
       <div className="max-w-5xl mx-auto">
-        <SectionTitle
-          subtitle="Journey"
-          title="My Development Journey"
-        />
+        <SectionTitle subtitle="Journey" title="My Development Journey" />
 
-        <div className="space-y-10">
+        <div className="space-y-6">
           {timeline.map((item, index) => (
             <motion.div
               key={item.year}
@@ -39,11 +36,11 @@ const Experience = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.2 }}
-              className="border-l-4 border-cyan-400 pl-6"
+              className="glass-panel rounded-2xl border-l-4 border-l-cyan-400 p-6 sm:p-8"
             >
-              <p className="text-cyan-400 font-bold">{item.year}</p>
+              <p className="text-cyan-300 font-bold">{item.year}</p>
               <h3 className="text-2xl font-bold mt-2">{item.title}</h3>
-              <p className="text-slate-400 mt-3">{item.description}</p>
+              <p className="text-slate-300 mt-3">{item.description}</p>
             </motion.div>
           ))}
         </div>
