@@ -166,7 +166,8 @@ body::after {
 .glass-panel .glass-panel,
 .glass-panel .glass-card,
 .glass-card .glass-panel,
-.glass-card .glass-card {
+.glass-card .glass-card,
+.glass-nav .glass-panel {
   background: var(--glass-bg-inner);
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
