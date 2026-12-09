@@ -84,20 +84,28 @@ const ProjectModal = ({ open, onClose, project }: Props) => {
               <Lock size={16} />
               {project.status}
             </span>
-            <button
-              disabled={!project.github}
-              className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.06] px-5 py-2 text-slate-100 transition hover:border-cyan-300/30 disabled:opacity-40"
-            >
-              <FaGithub size={18} />
-              GitHub
-            </button>
-            <button
-              disabled={!project.demo}
-              className="flex items-center gap-2 rounded-xl border border-cyan-200/30 bg-cyan-400/90 px-5 py-2 font-semibold text-slate-950 transition hover:bg-cyan-300 disabled:opacity-40"
-            >
-              <ExternalLink size={18} />
-              Live Demo
-            </button>
+            {project.github && (
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.06] px-5 py-2 text-slate-100 transition hover:border-cyan-300/30"
+              >
+                <FaGithub size={18} />
+                GitHub
+              </a>
+            )}
+            {project.demo && (
+              <a
+                href={project.demo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 rounded-xl border border-cyan-200/30 bg-cyan-400/90 px-5 py-2 font-semibold text-slate-950 transition hover:bg-cyan-300"
+              >
+                <ExternalLink size={18} />
+                Live Demo
+              </a>
+            )}
           </div>
         </div>
       </div>
