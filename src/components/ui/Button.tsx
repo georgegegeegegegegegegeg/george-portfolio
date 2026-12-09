@@ -15,8 +15,8 @@ const Button = ({
       className={clsx(
         "rounded-xl px-7 py-3 font-semibold transition duration-300 hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300",
         variant === "primary"
-          ? "bg-cyan-400/90 text-slate-950 border border-cyan-200/60 shadow-lg shadow-cyan-500/20 hover:bg-cyan-300"
-          : "glass-panel border border-cyan-300/60 text-cyan-200 hover:bg-cyan-400/15 hover:text-white"
+          ? "glass-primary-button"
+          : "glass-panel border border-cyan-300/60 text-cyan-100 hover:bg-white/10 hover:text-white"
       )}
     >
       {children}
