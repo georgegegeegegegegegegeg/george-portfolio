@@ -6,15 +6,13 @@ const TechBadge = ({ name }: Props) => {
   return (
     <div
       className="
-      px-4
-      py-2
-      rounded-full
-      border
-      border-cyan-400/40
-      bg-slate-900/70
-      backdrop-blur-md
-      text-cyan-300
-      shadow-lg
+        glass-panel
+        px-4
+        py-2
+        rounded-full
+        border border-cyan-300/35
+        text-cyan-200
+        shadow-[0_8px_30px_rgba(8,145,178,.16)]
       "
     >
       {name}
