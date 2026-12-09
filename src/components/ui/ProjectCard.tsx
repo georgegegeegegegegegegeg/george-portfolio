@@ -66,7 +66,7 @@ const ProjectCard = ({
 
         <p className="mt-4 leading-7 text-slate-300">{description}</p>
 
-        <div className="mt-6 rounded-2xl border border-white/[0.07] bg-slate-950/25 p-4">
+        <div className="project-feature-panel mt-6 rounded-2xl border border-white/[0.12] p-4">
           <h4 className="mb-3 text-sm font-semibold uppercase tracking-wider text-cyan-200">
             Key features
           </h4>
